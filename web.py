@@ -218,7 +218,7 @@ def run_web():
                 st.markdown("### Meraki Wireless Analytics")
                 st.caption("Comprehensive health analysis for Cisco Meraki Wireless networks.")
                 st.markdown("**Author:** SandroN")
-                st.markdown("[GitHub Project Repository](#)")
+                st.markdown("[GitHub Project Repository](https://github.com/SandroNardi/meraki_wireless_network_analytics)")
                 
                 st.divider()
                 
